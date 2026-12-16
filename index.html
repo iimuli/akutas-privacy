@@ -3,68 +3,552 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Akutas-sovelluksen tietosuojaseloste.">
     <title>Tietosuojaseloste - Akutas™</title>
+
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 40px auto; padding: 0 20px; }
-        h1 { border-bottom: 2px solid #e02424; padding-bottom: 10px; color: #111; }
-        h3 { color: #222; margin-top: 25px; }
-        p { margin-bottom: 15px; }
-        ul { margin-bottom: 15px; }
-        li { margin-bottom: 8px; }
-        .footer { margin-top: 50px; font-size: 0.85em; color: #666; border-top: 1px solid #eee; padding-top: 15px; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+            Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            border-bottom: 2px solid #e02424;
+            padding-bottom: 10px;
+            color: #111;
+        }
+
+        h3 {
+            color: #222;
+            margin-top: 25px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        ul {
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: #e02424;
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 0.85em;
+            color: #666;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
     </style>
 </head>
+
 <body>
-    <h1>Tietosuojaseloste</h1>
-    <p>Tämä tietosuojaseloste kuvaa, kuinka <strong>Akutas™</strong>-sovellus käsittelee tietoja. Sovellus on suunniteltu tietojen minimoinnin periaatetta noudattaen, eikä se toimi henkilötietorekisterinä perinteisessä mielessä.</p>
-    
-    <h3>1. Rekisterinpitäjä</h3>
-    <p>
-        StatFlow Medical Software Oy<br>
-        Y-tunnus: 3614442-8<br>
-        Sähköposti: yhteys@akutas.fi
-    </p>
 
-    <h3>2. Kerättävät tiedot ja niiden lähde</h3>
-    <p>Palveluun ei tallenneta potilastietoja eikä työntekijöiden henkilökohtaisia tietoja. Asiakasorganisaatio voi tallentaa palveluun ainoastaan yleisiä, roolipohjaisia yhteystietoja (kuten päivystysnumeroita).</p>
-    <p>Sovellus käsittelee toiminnan ja lisenssienhallinnan kannalta välttämättömiä teknisiä tietoja:</p>
-    <ul>
-        <li><strong>Lisenssi- ja laitetunnisteet:</strong> Organisaatiokohtainen lisenssiavain sekä laite- tai istuntokohtainen tunniste (UUID), jolla varmistetaan käyttöoikeus.</li>
-        <li><strong>Tekniset yhteyslokit:</strong> Palvelun tekninen alusta (Supabase) kerää automaattisesti rajatun ajan HTTP-pyyntöjen teknisiä lokitietoja (kuten IP-osoitteen ja aikaleiman) palvelun vianetsintää, tietoturvan ylläpitoa ja väärinkäytösten estämistä varten.</li>
-    </ul>
+<h1>Tietosuojaseloste</h1>
 
-    <h3>3. Tietojen käsittelyn tarkoitus ja oikeusperuste</h3>
-    <p>Teknisiä tunnisteita ja lokeja käsitellään oikeutetun edun sekä sopimuksen täytäntöönpanon perusteella seuraaviin tarkoituksiin:</p>
-    <ul>
-        <li>Sovelluksen käyttöoikeuden (lisenssin) todentamiseen ja valvontaan.</li>
-        <li>Tietoturvan varmistamiseen, pyyntörajoitusten (rate limiting) toteuttamiseen ja automatisoitujen väärinkäytösten estämiseen.</li>
-        <li>Oikean organisaatiokohtaisen sisältöpaketin kohdentamiseen ja lataamiseen laitteelle.</li>
-    </ul>
+<p>
+Tämä tietosuojaseloste kuvaa, kuinka
+<strong>StatFlow Medical Software Oy:n Akutas™-sovellus</strong>
+käsittelee henkilötietoja.
+</p>
 
-    <h3>4. Tietojen säilytys, sijainti ja alihankkijat</h3>
-    <p>Kaikki palvelun tietokannassa oleva tieto sijaitsee fyysisesti EU/ETA-alueella (Irlanti). Tietoja ei siirretä EU/ETA-alueen ulkopuolelle.</p>
-    <p>Palvelun tuottamisessa käytetään seuraavia teknisiä palveluntarjoajia:</p>
-    <ul>
-        <li><strong>Supabase (EU-alue, Irlanti):</strong> Tietokanta- ja taustajärjestelmäpalvelut. Teknisiä yhteyslokeja säilytetään palveluntarjoajan määrittämän lyhyen ajanjakson ajan, minkä jälkeen ne poistuvat automaattisesti.</li>
-        <li><strong>GitHub Pages:</strong> Tietosuojaselosteen verkkosivujen julkaisualusta.</li>
-    </ul>
+<p>
+Akutas on suunniteltu tietojen minimoinnin periaatetta noudattaen.
+Sovellus ei edellytä käyttäjien henkilökohtaisten käyttäjätilien,
+nimien tai yhteystietojen keräämistä.
+Sovellukseen ei ole tarkoitus tallentaa potilastietoja
+tai muita käyttäjien henkilökohtaisia tietoja.
+</p>
 
-    <h3>5. Tietoturva</h3>
-    <p>Palvelun tietoturva on toteutettu seuraavilla teknisillä suojatoimilla:</p>
-    <ul>
-        <li><strong>Yhteyksien ja datan salaus:</strong> Kaikki tietoliikenne palvelun ja tietokannan välillä on salattu (HTTPS/TLS), ja tallennettu tieto on salattu tietokantatasolla (AES-256).</li>
-        <li><strong>Tietojen eriyttäminen (RLS):</strong> Tietokantatason pääsynhallinta (Row Level Security) varmistaa, että kukin asiakasorganisaatio pääsee käsiksi vain oman organisaationsa tietoihin.</li>
-        <li><strong>Pääsynhallinta:</strong> Tietojen lataaminen edellyttää validia lisenssiavainta ja UUID-tunnistetta.</li>
-    </ul>
+<p>
+Henkilötietojen käsittelyssä noudatetaan EU:n yleistä
+tietosuoja-asetusta (EU 2016/679, GDPR) sekä soveltuvaa
+kansallista tietosuojalainsäädäntöä.
+</p>
 
-    <h3>6. Evästeet ja seuranta</h3>
-    <p>Sovelluksessa ei käytetä kolmannen osapuolen seurantatyökaluja (kuten Google Analytics) tai mainosevästeitä.</p>
 
-    <h3>7. Rekisteröidyn oikeudet</h3>
-    <p>Koska sovellus ei tallenna henkilönimiä tai muita suoria tunnistetietoja, teknisiä tunnisteita ei voida suoraan yhdistää tiettyyn luonnolliseen henkilöön. Mikäli sinulla on kysyttävää tietosuojasta, voit ottaa yhteyttä rekisterinpitäjään.</p>
+<h3>1. Rekisterinpitäjä</h3>
 
-    <div class="footer">
-        Päivitetty: 18.11.2026<br>
-    </div>
+<p>
+<strong>StatFlow Medical Software Oy</strong><br>
+Y-tunnus: 3614442-8<br>
+Sähköposti: yhteys@akutas.fi
+</p>
+
+<p>
+StatFlow Medical Software Oy toimii rekisterinpitäjänä
+tässä selosteessa kuvattujen omien käsittelytarkoitustensa osalta.
+</p>
+
+<p>
+Mikäli Akutas-palvelua käytetään asiakasorganisaation
+toimeksiannosta siten, että StatFlow käsittelee henkilötietoja
+asiakasorganisaation puolesta, käsittelyroolit ja vastuut
+määräytyvät osapuolten välisen sopimuksen ja tosiasiallisen
+käsittelyn perusteella.
+</p>
+
+
+<h3>2. Kerättävät tiedot ja niiden lähde</h3>
+
+<p>
+Akutas-sovellukseen ei saa tallentaa työntekijöiden nimiä,
+henkilökohtaisia sähköpostiosoitteita, puhelinnumeroita
+tai muita henkilökohtaisia tunnistetietoja.
+Sovelluksen käyttäjien tunnistaminen perustuu teknisiin
+laite- ja istuntokohtaisiin tunnisteisiin.
+</p>
+
+<p>
+Sovellus käsittelee seuraavia teknisiä tietoja:
+</p>
+
+<ul>
+
+<li>
+<strong>Anonyymit käyttäjätunnisteet (UUID):</strong>
+Supabasen anonyymi tunnistautuminen muodostaa yksilöllisen
+teknisen tunnisteen, jonka avulla sovelluksen istunto
+ja siihen liittyvät käyttöoikeudet voidaan tunnistaa.
+Tunniste ei sisällä käyttäjän nimeä tai sähköpostiosoitetta.
+</li>
+
+<li>
+<strong>Laitekohtaiset tunnisteet:</strong>
+Laitteen yksilöllinen tunniste (device_id), jonka avulla
+laitteen aktivointi ja käyttöoikeudet voidaan yhdistää
+oikeaan laitteeseen.
+</li>
+
+<li>
+<strong>Aktivointi- ja käyttöoikeustiedot:</strong>
+Laitteen aktivointiajankohta, käyttöoikeuden tila,
+organisaatiokohtainen lisenssitieto sekä käyttöoikeuksien
+hallintaan liittyvät tekniset tiedot.
+</li>
+
+<li>
+<strong>Tekniset käyttöaikaleimat:</strong>
+Laitteen viimeisin yhteydenotto palveluun (last_seen_at)
+sekä muut sovelluksen toiminnan kannalta tarpeelliset
+tekniset aikaleimat.
+</li>
+
+<li>
+<strong>Laitealiakset:</strong>
+Laitteiden hallinnassa voidaan käyttää laitekohtaisia
+tunnisteita. Aliaksissa tulee käyttää ainoastaan
+organisaatioon tai laitteeseen liittyviä tunnisteita,
+ei henkilöiden nimiä tai muita henkilötietoja.
+</li>
+
+<li>
+<strong>Tekniset yhteyslokit:</strong>
+Palvelun tekninen alusta voi muodostaa HTTP-pyyntöihin
+liittyviä teknisiä lokitietoja, kuten IP-osoitteita,
+aikaleimoja ja pyyntöjen teknisiä tietoja.
+</li>
+
+</ul>
+
+<p>
+UUID-tunnisteet, laitetunnisteet, IP-osoitteet ja
+käyttöaikaleimat voivat olla GDPR:n mukaisia henkilötietoja,
+mikäli niiden avulla henkilö voidaan tunnistaa suoraan
+tai välillisesti.
+</p>
+
+<p>
+Tietoja ei ole tarkoitettu yksittäisten työntekijöiden
+henkilöllisyyden selvittämiseen tai heidän työskentelynsä
+henkilökohtaiseen seurantaan.
+</p>
+
+<p>
+Tiedot muodostuvat sovelluksen teknisen käytön yhteydessä
+sekä palvelun teknisen alustan automaattisesti tuottamista
+lokitiedoista.
+</p>
+
+
+<h3>3. Tietojen käsittelyn tarkoitus ja oikeusperuste</h3>
+
+<p>
+Teknisiä tietoja käsitellään seuraaviin tarkoituksiin:
+</p>
+
+<ul>
+
+<li>
+Sovelluksen käyttöoikeuksien ja lisenssien todentaminen
+ja hallinta.
+</li>
+
+<li>
+Laitteiden aktivoinnin ja käyttöoikeuden tilan ylläpitäminen.
+</li>
+
+<li>
+Oikean organisaatiokohtaisen sisältöpaketin kohdentaminen
+ja lataaminen laitteelle.
+</li>
+
+<li>
+Palvelun teknisen toiminnan ja tietoturvan varmistaminen.
+</li>
+
+<li>
+Väärinkäytösten ja automatisoitujen haitallisten
+pyyntöjen estäminen.
+</li>
+
+<li>
+Teknisten virheiden selvittäminen ja palvelun
+toimintavarmuuden ylläpitäminen.
+</li>
+
+</ul>
+
+<p>
+Henkilötietojen käsittelyn ensisijaisena oikeusperusteena
+on GDPR:n 6 artiklan 1 kohdan f alakohdan mukainen
+rekisterinpitäjän oikeutettu etu.
+</p>
+
+<p>
+Oikeutettu etu muodostuu sovelluksen teknisen toiminnan,
+käyttöoikeuksien hallinnan, tietoturvan ja väärinkäytösten
+ehkäisemisen varmistamisesta.
+</p>
+
+<p>
+Käsittelyssä noudatetaan tietojen minimoinnin periaatetta.
+Teknisiä tietoja käsitellään vain siinä laajuudessa
+kuin palvelun toiminta ja turvallisuus edellyttävät.
+</p>
+
+
+<h3>4. Tietojen säilytysajat</h3>
+
+<p>
+Henkilötietoja säilytetään vain niin kauan kuin niiden
+käsittely on tarpeellista tässä selosteessa kuvattujen
+käyttötarkoitusten toteuttamiseksi.
+</p>
+
+<ul>
+
+<li>
+<strong>Laite- ja käyttäjätunnisteet:</strong>
+Säilytetään aktiivisen käyttöoikeuden ja teknisen
+käyttötarpeen ajan. Käyttöoikeuden päätyttyä tarpeettomat
+tunnisteet poistetaan tai anonymisoidaan.
+</li>
+
+<li>
+<strong>Aktivointitiedot:</strong>
+Säilytetään käyttöoikeuksien hallinnan edellyttämän ajan.
+Tarpeettomat tiedot poistetaan, kun niiden säilyttämiselle
+ei enää ole perustetta.
+</li>
+
+<li>
+<strong>Tekniset käyttöaikaleimat:</strong>
+Säilytetään teknisen toiminnan ja käyttöoikeuksien
+hallinnan edellyttämän ajan.
+</li>
+
+<li>
+<strong>Palveluntarjoajan lokitiedot:</strong>
+Säilytetään palveluntarjoajan palvelupaketin ja
+lokityypin mukaisten säilytyskäytäntöjen perusteella.
+</li>
+
+</ul>
+
+<p>
+Tietojen poistaminen toteutetaan sovelluksen ja
+palveluntarjoajien teknisten poistokäytäntöjen mukaisesti.
+Varmuuskopioissa olevat tiedot poistuvat käytössä olevan
+varmuuskopiointikierron mukaisesti.
+</p>
+
+
+<h3>5. Tietojen sijainti ja palveluntarjoajat</h3>
+
+<p>
+Akutas-palvelun tietokanta- ja taustajärjestelmäpalveluissa
+käytetään seuraavia teknisiä palveluntarjoajia:
+</p>
+
+<ul>
+
+<li>
+<strong>Supabase:</strong>
+Tietokanta-, tunnistautumis- ja taustajärjestelmäpalvelut.
+Akutas-projektin tietokanta sijaitsee EU-alueella
+(Irlanti). Supabase käsittelee henkilötietoja
+palveluntarjoajana StatFlow Medical Software Oy:n
+puolesta siltä osin kuin käsittely tapahtuu
+StatFlow'n toimeksiannosta.
+</li>
+
+<li>
+<strong>GitHub Pages:</strong>
+Tietosuojaselosteen verkkosivun julkaisualusta.
+GitHub Pages ei toimi Akutas-sovelluksen tietokanta-
+tai lisenssinhallintajärjestelmänä.
+Verkkosivuston julkaisemiseen ja vierailuun liittyvien
+teknisten tietojen käsittelyyn sovelletaan
+GitHubin omia tietosuojakäytäntöjä.
+</li>
+
+</ul>
+
+<p>
+Palveluntarjoajat voivat käyttää omia alihankkijoitaan
+palveluiden tuottamiseen. Ajantasaiset tiedot Supabasen
+alihankkijoista ja tietojen käsittelyyn liittyvistä
+järjestelyistä ovat saatavilla Supabasen virallisessa
+alihankkijaluettelossa:
+</p>
+
+<p>
+<a href="https://supabase.com/legal/customer-resources/subprocessor-list"
+target="_blank" rel="noopener noreferrer">
+Supabase – Subprocessor List
+</a>
+</p>
+
+<p>
+Henkilötietojen mahdollisiin EU/ETA-alueen ulkopuolisiin
+siirtoihin sovelletaan GDPR:n V luvun vaatimuksia.
+Mahdollisissa siirroissa käytetään soveltuvia
+tietosuojan suojatoimia.
+</p>
+
+
+<h3>6. Tietoturva</h3>
+
+<p>
+Palvelun tietoturva on toteutettu asianmukaisilla
+teknisillä ja organisatorisilla suojatoimilla.
+Näihin kuuluvat muun muassa:
+</p>
+
+<ul>
+
+<li>
+<strong>Salatut yhteydet:</strong>
+Tietoliikenne sovelluksen ja palvelun välillä
+suojataan HTTPS/TLS-salauksella.
+</li>
+
+<li>
+<strong>Tietokannan suojaus:</strong>
+Tietokantapalvelun tallennusratkaisuissa hyödynnetään
+palveluntarjoajan tarjoamia salaustoimintoja.
+</li>
+
+<li>
+<strong>Tietojen eriyttäminen:</strong>
+Tietokantatason pääsynhallintaa (Row Level Security, RLS)
+käytetään asiakasorganisaatioiden tietojen eriyttämiseen
+toisistaan soveltuvissa tietokantatauluissa.
+</li>
+
+<li>
+<strong>Käyttöoikeuksien hallinta:</strong>
+Sovelluksen käyttöoikeudet ja laitteiden aktivointi
+tarkistetaan teknisten tunnisteiden ja lisenssitietojen avulla.
+</li>
+
+<li>
+<strong>Pääsyn rajoittaminen:</strong>
+Tietokannan ja palvelun hallintatoiminnot rajataan
+vain niihin oikeutetuille tahoille.
+</li>
+
+</ul>
+
+<p>
+Tietoturvatoimenpiteitä arvioidaan ja kehitetään
+palvelun teknisen toteutuksen ja turvallisuusvaatimusten
+kehittyessä.
+</p>
+
+
+<h3>7. Henkilötietojen syöttämisen rajoitukset</h3>
+
+<p>
+Akutas on suunniteltu käytettäväksi ilman käyttäjien
+henkilökohtaisten tietojen tallentamista.
+Sovellukseen ei saa syöttää tai tallentaa:
+</p>
+
+<ul>
+
+<li>Työntekijöiden tai muiden henkilöiden nimiä.</li>
+
+<li>Henkilökohtaisia sähköpostiosoitteita.</li>
+
+<li>Henkilökohtaisia puhelinnumeroita.</li>
+
+<li>Potilastietoja tai muita terveystietoja.</li>
+
+<li>Muita tarpeettomia henkilötietoja.</li>
+
+</ul>
+
+<p>
+Laitteiden ja käyttöoikeuksien tunnistamisessa tulee
+käyttää organisaatio- tai laitekohtaisia tunnisteita,
+jotka eivät sisällä henkilökohtaisia tietoja.
+</p>
+
+<p>
+Asiakasorganisaatio vastaa siitä, että sen sovellukseen
+toimittama ja tallentama sisältö ei sisällä kiellettyjä
+tai tarpeettomia henkilötietoja.
+</p>
+
+<p>
+Mikäli sovellukseen päätyy vahingossa henkilötietoja,
+niiden poistamisesta tai muusta asianmukaisesta
+käsittelystä huolehditaan tilanteen edellyttämällä tavalla.
+</p>
+
+
+<h3>8. Evästeet ja seuranta</h3>
+
+<p>
+Akutas-sovelluksessa ei käytetä mainosevästeitä
+tai käyttäjien käyttäytymisen markkinointitarkoituksessa
+seurantaan tarkoitettuja kolmannen osapuolen
+analytiikkatyökaluja, kuten Google Analyticsia.
+</p>
+
+<p>
+Sovelluksen teknisen toiminnan kannalta välttämättömiä
+tunnisteita voidaan käyttää käyttöoikeuksien hallintaan,
+laitteiden tunnistamiseen ja palvelun turvallisuuden
+varmistamiseen.
+</p>
+
+
+<h3>9. Rekisteröidyn oikeudet</h3>
+
+<p>
+Rekisteröidyllä on soveltuvan tietosuojalainsäädännön
+mukaisesti seuraavat oikeudet:
+</p>
+
+<ul>
+
+<li>Oikeus saada tietoa henkilötietojensa käsittelystä.</li>
+
+<li>Oikeus tarkastaa itseään koskevat henkilötiedot.</li>
+
+<li>Oikeus pyytää virheellisten tietojen oikaisemista.</li>
+
+<li>
+Oikeus pyytää henkilötietojen poistamista
+tietosuojalainsäädännön edellyttämissä tilanteissa.
+</li>
+
+<li>
+Oikeus pyytää henkilötietojen käsittelyn rajoittamista.
+</li>
+
+<li>
+Oikeus vastustaa oikeutettuun etuun perustuvaa
+henkilötietojen käsittelyä.
+</li>
+
+<li>
+Oikeus siirtää tiedot järjestelmästä toiseen
+silloin, kun GDPR:n 20 artiklan edellytykset täyttyvät.
+</li>
+
+</ul>
+
+<p>
+Rekisteröity voi käyttää oikeuksiaan ottamalla yhteyttä
+rekisterinpitäjään:
+</p>
+
+<p>
+<strong>yhteys@akutas.fi</strong>
+</p>
+
+<p>
+Rekisterinpitäjä voi tarvittaessa pyytää lisätietoja
+henkilöllisyyden varmistamiseksi ennen tietopyyntöön
+vastaamista.
+</p>
+
+<p>
+Koska sovellus ei kerää käyttäjien nimiä tai
+henkilökohtaisia käyttäjätunnuksia, yksittäisen
+rekisteröidyn tietojen yksilöiminen voi edellyttää
+lisätietoja esimerkiksi käytetystä laitteesta
+tai käyttöajankohdasta.
+</p>
+
+<p>
+Rekisteröidyllä on myös oikeus tehdä valitus
+valvontaviranomaiselle, jos hän katsoo henkilötietojensa
+käsittelyn olevan tietosuojalainsäädännön vastaista.
+Suomessa valvontaviranomainen on
+<a href="https://tietosuoja.fi/"
+target="_blank" rel="noopener noreferrer">
+Tietosuojavaltuutetun toimisto
+</a>.
+</p>
+
+
+<h3>10. Automaattinen päätöksenteko</h3>
+
+<p>
+Akutas ei tee käyttäjiä koskevia oikeusvaikutuksia
+tai vastaavalla tavalla merkittäviä vaikutuksia
+tuottavia automaattisia päätöksiä GDPR:n 22 artiklan
+tarkoittamalla tavalla.
+</p>
+
+
+<h3>11. Tietosuojaselosteen muutokset</h3>
+
+<p>
+StatFlow Medical Software Oy pidättää oikeuden
+päivittää tätä tietosuojaselostetta palvelun teknisen
+toteutuksen, toiminnallisuuksien tai sovellettavan
+lainsäädännön muuttuessa.
+</p>
+
+<p>
+Ajantasainen tietosuojaseloste on saatavilla
+Akutas-sovelluksen verkkosivustolla.
+</p>
+
+
+<div class="footer">
+    StatFlow Medical Software Oy<br>
+    Y-tunnus: 3614442-8<br>
+    Päivitetty: [päivämäärä]
+</div>
+
 </body>
 </html>
